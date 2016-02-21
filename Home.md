@@ -14,10 +14,10 @@
 * `sudo -E add-apt-repository ppa:kunal15595/iitg-kunal15595`
 * `sudo apt-get update`
 * `sudo apt-get install iitg-tproxy`
-* `iitg-tproxy -h`
+* `iitg-tproxy --help`
 
 ### Usage
-* Set config parameters -- `sudo iitg-tproxy -c`
+* Set config parameters -- `sudo iitg-tproxy --config`
 * Start/stop -- `sudo iitg-tproxy start/stop`
 
 ### Note
