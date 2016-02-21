@@ -24,4 +24,5 @@
 ### Note
 * Only for root accessible debian systems(Ubuntu/Mint).
 * Support only for HTTP proxy.
-* This work is extension of [repo](https://github.com/suhailsherif/IITG-Transparent-Proxy)
+* This work is extension of [repo](https://github.com/suhailsherif/IITG-Transparent-Proxy).
+* Give a _**star**_ at the top of this page if this software helps you.
