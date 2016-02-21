@@ -1,5 +1,4 @@
-## iitg-tproxy
-##### Transparent proxy in debian
+## Transparent proxy in debian
 
 ### [Launchpad](https://launchpad.net/~kunal15595/+archive/ubuntu/iitg-kunal15595/+packages)
 
