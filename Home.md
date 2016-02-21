@@ -1,8 +1,6 @@
 ## iitg-tproxy
 ##### Transparent proxy in debian
 
----
-
 ### Features
 * Transparent intercepting of TCP traffic at ports 80/443(all web traffic).
 * No compromise with speed -- does not relay traffic via 3rd-party servers(outside campus).
