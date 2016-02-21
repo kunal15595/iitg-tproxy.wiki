@@ -1,8 +1,9 @@
 # iitg-tproxy
-## Transparent proxy in debian
+##### Transparent proxy in debian
 
-## Installation
-* Add ppa. In a terminal `sudo -E add-apt-repository ppa:kunal15595/iitg-kunal15595`
+### Installation
+* Add ppa and install the package
+* `sudo -E add-apt-repository ppa:kunal15595/iitg-kunal15595`
 * `sudo apt-get update`
 * `sudo apt-get install iitg-tproxy`
 * `iitg-tproxy -h`
