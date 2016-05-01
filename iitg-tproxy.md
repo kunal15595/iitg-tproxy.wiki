@@ -22,6 +22,7 @@
 * Start/stop -- `sudo iitg-tproxy start/stop`
 
 ### Note
+* See that `/etc/resolv.conf` is empty, if apt is causing problems(initial delay) on terminal.
 * Only for root accessible debian systems(Ubuntu/Mint).
 * Support only for HTTP proxy.
 * This work is extension of [repo](https://github.com/suhailsherif/IITG-Transparent-Proxy).
